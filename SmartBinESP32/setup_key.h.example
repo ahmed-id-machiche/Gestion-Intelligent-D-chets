@@ -1,0 +1,3 @@
+#pragma once
+// Replace with your own 12 to 63 character setup password before uploading.
+constexpr char SETUP_KEY[] = "";

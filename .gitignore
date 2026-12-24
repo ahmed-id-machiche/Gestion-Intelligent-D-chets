@@ -1,0 +1,9 @@
+/SmartBinESP32/wifi_secrets.h
+/SmartBinESP32/setup_key.h
+
+/.local-archive/
+/.vscode/
+__pycache__/
+*.pyc
+/readings.db*
+/Smart-Waste-Monitor.zip
